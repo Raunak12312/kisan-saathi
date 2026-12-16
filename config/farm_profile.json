@@ -1,0 +1,33 @@
+{
+  "fields": [
+    {
+      "field_id": "FIELD-A1",
+      "name_hi": "धान का खेत",
+      "crop_hi": "धान",
+      "name_en": "paddy field",
+      "crop_en": "paddy",
+      "baseline": { "n": 148, "p": 34, "k": 182 }
+    },
+    {
+      "field_id": "FIELD-B7",
+      "name_hi": "गन्ने का खेत",
+      "crop_hi": "गन्ना",
+      "name_en": "sugarcane field",
+      "crop_en": "sugarcane",
+      "baseline": { "n": 118, "p": 27, "k": 214 }
+    },
+    {
+      "field_id": "FIELD-C3",
+      "name_hi": "मूंगफली का खेत",
+      "crop_hi": "मूंगफली",
+      "name_en": "groundnut field",
+      "crop_en": "groundnut",
+      "baseline": { "n": 96, "p": 41, "k": 158 }
+    }
+  ],
+  "thresholds": {
+    "low_ratio": 0.75,
+    "high_ratio": 1.5,
+    "sudden_change_ratio": 0.5
+  }
+}

@@ -1,0 +1,18 @@
+# GPU libraries (CUDA 12) so Whisper AND the Piper voices run on an NVIDIA GPU.
+# Works with NVIDIA drivers that support CUDA 12.6 or newer (for example 560.x).
+# Not needed for CPU-only runs (WHISPER_DEVICE=cpu, TTS_DEVICE=cpu) or CI.
+#
+# piper-tts pulls in the CPU build "onnxruntime"; replace it with the GPU build
+# after installing (both use the same Python module name):
+#   pip uninstall -y onnxruntime
+#   pip install --force-reinstall --no-deps onnxruntime-gpu==1.26.0
+#
+# Versions matter with a CUDA 12.6 driver: onnxruntime-gpu 1.27+ needs CUDA 13,
+# cuDNN 9.29 fails in Piper's convolutions, and NVRTC 12.9 is newer than the driver.
+onnxruntime-gpu==1.26.0
+nvidia-cublas-cu12==12.9.2.10
+nvidia-cudnn-cu12==9.10.2.21
+nvidia-cuda-runtime-cu12==12.9.79
+nvidia-cuda-nvrtc-cu12==12.6.85
+nvidia-cufft-cu12==11.4.1.4
+nvidia-curand-cu12==10.3.10.19

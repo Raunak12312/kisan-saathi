@@ -1,0 +1,11 @@
+# Kisan Saathi voice server (Python 3.11)
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+python-multipart==0.0.20
+httpx==0.28.1
+faster-whisper==1.1.1
+ctranslate2==4.9.2
+piper-tts==1.9.0
+web3==7.6.1
+# Internet search (DuckDuckGo, no API key) for questions the farm data cannot answer
+ddgs==9.16.1

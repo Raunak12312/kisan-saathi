@@ -1,0 +1,4 @@
+# Extra words Kisan Saathi should treat as abusive, one per line (Hindi or English).
+# They are added to the built-in lists in server/safety.py. Lines starting with # are ignored.
+# Example:
+# somebadword

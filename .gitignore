@@ -1,0 +1,15 @@
+# Local settings (copy from .env.example)
+.env
+
+# Downloaded models (see scripts/download_models.py)
+models/*
+!models/.gitkeep
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# HTTPS certificate and private key for phone access (never commit)
+certs/
